@@ -1,0 +1,5 @@
+Model,Accuracy,Precision,Recall,F1
+J48 (Decision Tree reference),82.0,0.246,0.286,0.264
+RandomForest,88.75,0.463,0.066,0.112
+NaiveBayes,64.4,0.207,0.738,0.322
+Logistic,88.7,0.478,0.084,0.14
